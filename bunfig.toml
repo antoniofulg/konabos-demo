@@ -1,0 +1,3 @@
+[run]
+# Auto-alias #!/usr/bin/env node shebangs to Bun across all `bun run` scripts
+bun = true

@@ -1,0 +1,34 @@
+{
+	"useTabs": true,
+	"tabWidth": 2,
+	"printWidth": 80,
+	"singleQuote": false,
+	"jsxSingleQuote": false,
+	"quoteProps": "as-needed",
+	"trailingComma": "all",
+	"semi": true,
+	"arrowParens": "always",
+	"bracketSameLine": false,
+	"bracketSpacing": true,
+	"sortTailwindcss": {
+		"stylesheet": "src/styles.css"
+	},
+	"ignorePatterns": [
+		"src/routeTree.gen.ts",
+		"**/*.gen.ts",
+		"src/styles.css",
+		"presentation.excalidraw",
+		"BRIEF.md",
+		"SPEAKER_NOTES.md",
+		"references/**",
+		".agents/**",
+		".claude/**",
+		".impeccable/**",
+		"AGENTS.md",
+		"README.md",
+		"skills-lock.json",
+		".output/**",
+		"dist/**",
+		"node_modules/**"
+	]
+}

@@ -1,0 +1,166 @@
+{
+  "skills": {
+    "frontend-craft": {
+      "commit": "611d9b2b8d50c95b17f55589efca919cd1aea653",
+      "computedHash": "58fdefa56884e6a5f35909503247cd053c45235de8195eeb6ffafe33d78d70e4",
+      "skillPath": "skills/frontend-craft/SKILL.md",
+      "source": "antoniofulg/frontend-craft",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "a328db604d6a90b52baf19e1a9258dd468e479c1",
+      "computedHash": "0634d05b0db7b63057386f22005717c2a4757426b2e719817d6092c738cb6cd2",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "react-start": {
+      "commit": "0b6d4f3f6b42e704555d9ff0014ddbf8b44f8e09",
+      "computedHash": "757c0b3d44f3ab6d5f7c7e3143d4ed9ad2b478efbb587d2d9225518f530af8d5",
+      "skillPath": "packages/react-start/skills/react-start/SKILL.md",
+      "source": "TanStack/router",
+      "sourceType": "github"
+    },
+    "router-core": {
+      "commit": "0b6d4f3f6b42e704555d9ff0014ddbf8b44f8e09",
+      "computedHash": "a9a78c45ef9496170e11141897cf06fa3932d68a49ce1da9abf750a22066758c",
+      "skillPath": "packages/router-core/skills/router-core/SKILL.md",
+      "source": "TanStack/router",
+      "sourceType": "github"
+    },
+    "start-core": {
+      "commit": "0b6d4f3f6b42e704555d9ff0014ddbf8b44f8e09",
+      "computedHash": "07a97186cd2e03dfea5a10b64d284b18fc4322c3b6b61174d4a5cb95cb3a13d6",
+      "skillPath": "packages/start-client-core/skills/start-core/SKILL.md",
+      "source": "TanStack/router",
+      "sourceType": "github"
+    },
+    "tailwindcss": {
+      "commit": "93655db210f1860822215d5a9bd86f580ffb1239",
+      "computedHash": "d29a4861f3f47a309a0552562cc51cd07ed0eafac2a8e01b09e282af8af5ee64",
+      "skillPath": "skills/mine/tailwindcss/SKILL.md",
+      "source": "pedronauck/skills",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1",
+      "computedHash": "a05b1e73d66195a9cc5fb3136c4a6d038e57c8033c69bd5319473b8b03f4d68c",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    },
+    "wtk": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "b5bf12f061584a76a35479b9fe1541235dc6a288b1cfb7b4bdae2607c23e706e",
+      "skillPath": ".agents/skills/wtk/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-deep-review": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "21d64a002c02734d2bda8912109c06d45e22b45317d4b84387037354772a9c03",
+      "skillPath": ".agents/skills/wtk-deep-review/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-discover": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "6b4561f6820cf56259955fc156af86b73eaf3604e2af83b4f6b9ac61b66ed6c8",
+      "skillPath": ".agents/skills/wtk-discover/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-implement": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "863f33f1515c3f5f20d02842be28bfcaf37d8a960b63224bb786e67ef1e5af49",
+      "skillPath": ".agents/skills/wtk-implement/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-knowledge-check": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "10826cfaee239d7f9fc1e3174dd5f61d5d322b3b641d84be3ba2adbf05ca6734",
+      "skillPath": ".agents/skills/wtk-knowledge-check/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-lean": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "b6f88a71ae642144f607053965706f13786e1cd9053008cd7efad5da7fcf5906",
+      "skillPath": ".agents/skills/wtk-lean/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-plan": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "a9619e92df6a813f027d977eb539366a35f3edfe07db6fc813debe1f5f805b70",
+      "skillPath": ".agents/skills/wtk-plan/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-plan-review": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "59366c0d8e4067d6e89e8b6c39e2900dd4f06d40c429fefe0559e03a48122423",
+      "skillPath": ".agents/skills/wtk-plan-review/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-qa": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "92ce99d59876d6e6bb7cb9d4656aed6e9682b46f2c3431dc0ddf1b568734bbd7",
+      "skillPath": ".agents/skills/wtk-qa/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-qa-execute": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "b5110a75349d8920c39192b50c755c56958452a0983d704c79ba13012b8687a8",
+      "skillPath": ".agents/skills/wtk-qa-execute/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-qa-plan": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "9b0718d331541ab02a6019f85e66e2b8347a9ce12eaf846a30c719b1999ea4f6",
+      "skillPath": ".agents/skills/wtk-qa-plan/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-reuse-review": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "0bd4dfb5e91ed6ff0f994ce724a27b3d99db8015018d51264f57a399681e59d0",
+      "skillPath": ".agents/skills/wtk-reuse-review/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-setup": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "558dde2154d74ae20dbacd4a335aa70c162a8a38c43d1d824d764af6772edd9f",
+      "skillPath": ".agents/skills/wtk-setup/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-ship": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "81af90802a368f10d0e2bb92c543b826bb159723c9a8ef80def3513a7735052a",
+      "skillPath": ".agents/skills/wtk-ship/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-test-audit": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "b5654d25acdf414fff9ccae11929516c6c83c10330c375b65dbca85554a5bd86",
+      "skillPath": ".agents/skills/wtk-test-audit/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    },
+    "wtk-test-review": {
+      "commit": "daee523172eba387a2a2933d4b2aad264fe4f7e4",
+      "computedHash": "dacf573f8aa8e0c8e02eaa23fe981d6096037b1ebdaeb62e2648508c0c2a6f6f",
+      "skillPath": ".agents/skills/wtk-test-review/SKILL.md",
+      "source": "antoniofulg/workflow-toolkit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,16 @@
+#!/bin/sh
+# Pre-push gate: block direct pushes to main/master and run full local checks.
+set -eu
+
+while read -r _local_ref _local_sha remote_ref _remote_sha; do
+	case "$remote_ref" in
+		refs/heads/main|refs/heads/master)
+			echo "pre-push: direct pushes to ${remote_ref#refs/heads/} are blocked." >&2
+			echo "Create a short-lived branch (feat/..., fix/..., chore/...) and merge via Pull Request." >&2
+			echo "Emergency bypass: git push --no-verify" >&2
+			exit 1
+			;;
+	esac
+done
+
+bun --no-env-file run check

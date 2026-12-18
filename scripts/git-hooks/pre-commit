@@ -1,0 +1,6 @@
+#!/bin/sh
+# Pre-commit gate: enforce formatting (`bun fmt`) and strict Oxlint rules.
+set -eu
+
+bun --no-env-file fmt --check
+./node_modules/.bin/oxlint --deny-warnings src scripts tests vite.config.ts

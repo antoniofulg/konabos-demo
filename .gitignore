@@ -1,0 +1,18 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.env
+.env*
+.nitro
+.tanstack
+.output
+.vinxi
+__unconfig*
+# Personal agent setup, not shared project instructions
+/global-agent-instructions.md
+/CLAUDE.local.md
+# Local design skill cache/overrides
+.impeccable/config.local.json
+.impeccable/hook.cache.json

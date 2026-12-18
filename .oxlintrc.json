@@ -1,42 +1,187 @@
 {
-	"$schema": "./node_modules/oxlint/configuration_schema.json",
-	"categories": {
-		"correctness": "error"
-	},
-	"plugins": ["react", "jsx-a11y", "typescript", "unicorn", "oxc"],
-	"rules": {
-		"react/react-in-jsx-scope": "off",
-		"jsx-a11y/alt-text": "error",
-		"jsx-a11y/autocomplete-valid": "off",
-		"jsx-a11y/prefer-tag-over-role": "off",
-		"react/no-danger": "error",
-		"react-hooks/rules-of-hooks": "error",
-		"typescript/consistent-type-imports": "warn",
-		"react/jsx-no-target-blank": "error",
-		"eslint/no-script-url": "error",
-		"eslint/no-proto": "error",
-		"eslint/no-prototype-builtins": "error",
-		"eslint/eqeqeq": ["error", "always", { "null": "ignore" }],
-		"eslint/no-fallthrough": "error",
-		"eslint/no-case-declarations": "error",
-		"eslint/default-case-last": "error",
-		"eslint/no-self-compare": "error",
-		"eslint/no-redeclare": "error",
-		"eslint/array-callback-return": "error",
-		"unicorn/no-instanceof-array": "error",
-		"typescript/ban-ts-comment": "error"
-	},
-	"ignorePatterns": [
-		"src/routeTree.gen.ts",
-		"**/*.gen.ts",
-		"presentation.excalidraw",
-		"BRIEF.md",
-		"SPEAKER_NOTES.md",
-		"references/**",
-		".agents/**",
-		".claude/**",
-		".output/**",
-		"dist/**",
-		"node_modules/**"
-	]
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "categories": { "correctness": "error" },
+  "plugins": ["react", "jsx-a11y", "typescript", "unicorn", "oxc"],
+  "jsPlugins": ["@shadcn/lint"],
+  "settings": {
+    "shadcn": {
+      "note": "Primitives in src/components/ui own appearance; consumers compose layout plus the categories their contract allows."
+    }
+  },
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "jsx-a11y/alt-text": "error",
+    "jsx-a11y/autocomplete-valid": "off",
+    "jsx-a11y/prefer-tag-over-role": "off",
+    "react/no-danger": "error",
+    "react-hooks/rules-of-hooks": "error",
+    "typescript/consistent-type-imports": "warn",
+    "react/jsx-no-target-blank": "error",
+    "eslint/no-script-url": "error",
+    "eslint/no-proto": "error",
+    "eslint/no-prototype-builtins": "error",
+    "eslint/eqeqeq": ["error", "always", { "null": "ignore" }],
+    "eslint/no-fallthrough": "error",
+    "eslint/no-case-declarations": "error",
+    "eslint/default-case-last": "error",
+    "eslint/no-self-compare": "error",
+    "eslint/no-redeclare": "error",
+    "eslint/array-callback-return": "error",
+    "unicorn/no-instanceof-array": "error",
+    "typescript/ban-ts-comment": "error",
+    "shadcn/no-restyle": [
+      "error",
+      {
+        "allow": ["layout"],
+        "contracts": [
+          {
+            "pattern": "^Alert$",
+            "allow": [
+              "layout",
+              "gap-*",
+              "m-*",
+              "mx-*",
+              "my-*",
+              "mt-*",
+              "mr-*",
+              "mb-*",
+              "ml-*",
+              "space-y-*",
+              "space-x-*",
+              "motion",
+              "animate-in",
+              "animate-out",
+              "opacity-*"
+            ],
+            "message": "\"{{component}}\" owns its padding, radius, and surface. Pass only layout, gap, or outer margins here; extend {{file}} if a new Alert variant is needed."
+          },
+          {
+            "pattern": "^Card(?!Icon)\\w*$",
+            "allow": [
+              "layout",
+              "spacing",
+              "typography",
+              "color",
+              "motion",
+              "animate-in",
+              "animate-out",
+              "opacity-*",
+              "fade-in-*",
+              "fade-out-*",
+              "zoom-in-*",
+              "zoom-out-*",
+              "slide-in-from-*",
+              "slide-in-to-*",
+              "slide-out-from-*",
+              "slide-out-to-*",
+              "spin-in-*"
+            ],
+            "deny": ["rounded-*"],
+            "message": "\"{{component}}\" owns its surface corners and elevation. Do not restyle radius or shadows; extend {{file}} if a new Card variant is needed."
+          },
+          {
+            "pattern": "^(CardIcon|AlertTitle|AlertDescription|Table\\w*|Sidebar\\w*|DropdownMenu\\w*|ContextMenu\\w*|Menubar\\w*|NavigationMenu\\w*|Command\\w*|Collapsible\\w*|ScrollArea|ScrollBar|Empty\\w*|Item\\w*|Pagination\\w*|Progress\\w*|Carousel\\w*|Chart\\w*|InputGroup\\w*|Field\\w*|Skeleton|Resizable\\w*|Breadcrumb\\w*|ButtonGroup\\w*|TabsContent|AspectRatio|RadioGroup|HoverCardTrigger)$",
+            "allow": [
+              "layout",
+              "spacing",
+              "typography",
+              "shape",
+              "color",
+              "motion",
+              "animate-in",
+              "animate-out",
+              "opacity-*",
+              "fade-in-*",
+              "fade-out-*",
+              "zoom-in-*",
+              "zoom-out-*",
+              "slide-in-from-*",
+              "slide-in-to-*",
+              "slide-out-from-*",
+              "slide-out-to-*",
+              "spin-in-*"
+            ],
+            "message": "Composition region \"{{component}}\" accepts layout, spacing, typography, shape, color, motion and opacity classes. Shadow, blur and custom classes stay with the primitive in {{file}}."
+          }
+        ],
+        "message": {
+          "spacing": "\"{{component}}\" owns its spacing. Use a size or variant ({{sizes|none defined}}), or place space with margin here or gap on the parent.",
+          "default": "Use a \"{{component}}\" variant ({{variants|none defined}}) instead of \"{{className}}\". Extend the primitive in {{file}} only if the design calls for it."
+        }
+      }
+    ],
+    "shadcn/no-raw-colors": [
+      "error",
+      {
+        "message": "Use a theme color from {{file}} instead of \"{{className}}\". {{suggestions}}"
+      }
+    ],
+    "shadcn/no-arbitrary-values": [
+      "error",
+      {
+        "allow": [
+          "layout",
+          "text-[10px]",
+          "text-[8px]",
+          "tracking-[0.18em]",
+          "rounded-[3px]",
+          "transition-[width]",
+          "ease-[cubic-bezier(0.2,0,0,1)]",
+          "blur-[4px]"
+        ],
+        "message": "Use {{suggestions|a theme token or scale value}} instead of \"{{className}}\". Approved off-scale values are listed in .oxlintrc.json."
+      }
+    ],
+    "shadcn/no-inline-styles": "error",
+    "shadcn/no-unknown-classes": ["error", { "allow": ["cn-input-otp"] }],
+    "shadcn/require-static-classes": "error"
+  },
+  "overrides": [
+    {
+      "files": ["tests/**"],
+      "rules": { "eslint/no-script-url": "off" }
+    },
+    {
+      "files": ["**/src/components/ui/label.tsx"],
+      "rules": { "jsx-a11y/label-has-associated-control": "off" }
+    },
+    {
+      "files": [
+        "**/src/components/ui/carousel.tsx",
+        "**/src/hooks/use-mobile.ts"
+      ],
+      "rules": { "react/set-state-in-effect": "off" }
+    },
+    {
+      "files": ["**/src/components/ui/input-group.tsx"],
+      "rules": {
+        "jsx-a11y/click-events-have-key-events": "off",
+        "jsx-a11y/no-noninteractive-element-interactions": "off"
+      }
+    },
+    {
+      "files": ["**/src/components/ui/**"],
+      "rules": {
+        "shadcn/no-restyle": "off",
+        "shadcn/no-arbitrary-values": "off",
+        "shadcn/require-static-classes": "off"
+      }
+    }
+  ],
+  "ignorePatterns": [
+    "src/routeTree.gen.ts",
+    "**/*.gen.ts",
+    "presentation.excalidraw",
+    "BRIEF.md",
+    "SPEAKER_NOTES.md",
+    "PROMPT.md",
+    "docs/**",
+    "references/**",
+    "benchmark/**",
+    ".agents/**",
+    ".claude/**",
+    ".output/**",
+    "dist/**",
+    "node_modules/**"
+  ]
 }

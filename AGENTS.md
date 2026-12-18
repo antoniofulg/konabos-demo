@@ -10,9 +10,10 @@ Project sources own product and design decisions. Skills supply procedures, not 
 
 | Task | Read first | What to check |
 | --- | --- | --- |
+| Live demo kickoff, Orca variations, multi-harness dispatch | [Live Demo Kickoff](docs/guidelines/live-demo-kickoff.md), [Brief](BRIEF.md), and [References](references/) | Run pre-flight reference check, ask only missing decisions in one short turn, enforce clean-context verification, and guide the next Frame 06 stage. |
 | Product scope, audience, messaging, new pages or variations | [Brief](BRIEF.md) | Match the target audience, value proposition, core sections, and explicit constraints. Flag any unstated assumption before inventing claims. |
 | Visual direction, typography, layout rhythm, brand references | [Brief](BRIEF.md) and [References](references/) | Ground layout, hierarchy, palette, and component craft in the provided references rather than generic defaults. |
-| UI, responsive layout, forms, accessibility | [Brief](BRIEF.md), [frontend-craft](.agents/skills/frontend-craft/SKILL.md), and [impeccable](.agents/skills/impeccable/SKILL.md) | Check mobile and desktop widths in a live browser, keyboard focus, contrast, and empty/error states. |
+| UI, responsive layout, forms, accessibility, motion, SEO | [Brief](BRIEF.md), [Frontend Standards](docs/guidelines/frontend-standards.md), [frontend-craft](.agents/skills/frontend-craft/SKILL.md), and [impeccable](.agents/skills/impeccable/SKILL.md) | Check `1440px` desktop and `375px` mobile widths in a live browser, keyboard focus, WCAG AA contrast, JSON-LD, and `prefers-reduced-motion`. |
 | Routes, SSR, loaders, Tailwind styling | [start-core](.agents/skills/start-core/SKILL.md), [react-start](.agents/skills/react-start/SKILL.md), [router-core](.agents/skills/router-core/SKILL.md), and [tailwindcss](.agents/skills/tailwindcss/SKILL.md) | Keep route files clean, type-safe, and aligned with TanStack Start and Tailwind v4 conventions. |
 | Repo gates, formatting, linting, hooks, build | [Package scripts](package.json) and [README](README.md) | Run `bun run check` (`lint` + `typecheck` + `test` + `build`) and keep local git hooks intact. |
 
